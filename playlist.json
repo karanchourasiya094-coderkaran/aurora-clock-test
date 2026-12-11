@@ -1,8 +1,0 @@
-{
-  "device_id": "AURORA_NODE_01",
-  "quota_mb": 50,
-  "used_mb": 4.2,
-  "songs": {
-    "song1": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
-  }
-}
